@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/assets/hero.png" alt="Abstract timeline of calm blue planning blocks" width="100%"></p>
+<p align="center"><img src="assets/project-house-research-hero.webp" alt="Tempo Planner · Project House" width="100%"></p>
 
 <p align="center"><img src="src/assets/icon-192.png" alt="Tempo clock icon" width="96"></p>
 
